@@ -13,4 +13,5 @@ For performance the logging would need to be asynchronous.
 
 # Challenges
 
+## Identity
 Knowing the IP address is not enough. The audit use case is interested in _who_. So the proxy would need to understand the [identity](ClientIdentity) of the remote client.
