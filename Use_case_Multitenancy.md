@@ -10,3 +10,13 @@ The proxy can intercept all RPCs which contain names and enforce that those sent
 
 Adding prefixes eats into the limited number of characters (249) in a topic's name. 
 In practice this unlikely to be a problem, however, as only one or two characters are needed, assuming we can map tenants to a small number of characters (how many tenants need to share the same cluster? 62²=3844 – `[a-zA-Z0-9]{2}` – seems like a lot).
+
+# Challenges
+
+## Obtaining the tenant id
+
+This could be done in multiple ways:
+
+* SNI
+* Using listeners-per tenant -- probably doesn't scale very well
+* Via authentication
