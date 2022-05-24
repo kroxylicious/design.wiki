@@ -17,3 +17,5 @@ There would need to be support for a variety of conditions about when to validat
 # Challenges
 
 ## Topic ids
+
+See [TopicIds](TopicIds).
