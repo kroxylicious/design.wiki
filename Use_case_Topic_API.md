@@ -28,7 +28,7 @@ Kube Client ───────────────────→ Kube ap
                                         KRPC (CreateTopics)
 ```
 
-Challenges:
+# Challenges
 
 * Kube and Kafka still have different authz/permissioning models
 * Kube and Kafka have different rules about what constitutes legal names for their resources. This requires some policy for dealing with names that are legal in one but not the other. 
